@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Strings
 - [Q1. Find the Difference](./LeetCode/Easy/Q1%20Find%20the%20Difference) - *Easy*
+
+## Arrays
+- [Q2. Elimination Game](./LeetCode/Medium/Q2%20Elimination%20Game) - *Medium*
