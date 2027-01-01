@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 
 ## Strings
+- [Q3. Decode String](./LeetCode/Medium/Q3%20Decode%20String) - *Medium*
 - [Q1. Is Subsequence](./LeetCode/Easy/Q1%20Is%20Subsequence) - *Easy*
 - [Q1. Find the Difference](./LeetCode/Easy/Q1%20Find%20the%20Difference) - *Easy*
 
