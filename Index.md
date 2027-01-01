@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 
 ## Strings
+- [Q4. Longest Substring with At Least K Repeating Characters](./LeetCode/Medium/Q4%20Longest%20Substring%20with%20At%20Least%20K%20Repeating%20Characters) - *Medium*
 - [Q3. Decode String](./LeetCode/Medium/Q3%20Decode%20String) - *Medium*
 - [Q1. Is Subsequence](./LeetCode/Easy/Q1%20Is%20Subsequence) - *Easy*
 - [Q1. Find the Difference](./LeetCode/Easy/Q1%20Find%20the%20Difference) - *Easy*
