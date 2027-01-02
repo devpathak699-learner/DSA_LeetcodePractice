@@ -13,6 +13,7 @@ All solved problems organized by pattern/category.
 - [Q1. Find the Difference](./LeetCode/Easy/Q1%20Find%20the%20Difference) - *Easy*
 
 ## Arrays
+- [Q1. Rotate Function](./LeetCode/Medium/Q1%20Rotate%20Function) - *Medium*
 - [Q2. Elimination Game](./LeetCode/Medium/Q2%20Elimination%20Game) - *Medium*
 
 ## Arrays & Hashing
