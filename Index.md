@@ -17,6 +17,7 @@ All solved problems organized by pattern/category.
 - [Q2. Elimination Game](./LeetCode/Medium/Q2%20Elimination%20Game) - *Medium*
 
 ## Arrays & Hashing
+- [Q3. Random Pick Index](./LeetCode/Medium/Q3%20Random%20Pick%20Index) - *Medium*
 - [Q3. Perfect Rectangle](./LeetCode/Hard/Q3%20Perfect%20Rectangle) - *Hard*
 
 ## Bit Manipulation
